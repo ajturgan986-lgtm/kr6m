@@ -1,0 +1,121 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 0 32px;
+  background: linear-gradient(90deg, #ff5ca8 0%, #ff7eb6 50%, #ffb2cd 100%);
+  box-shadow: 0 2px 12px rgba(255, 92, 168, 0.18);
+}
+
+.header__title {
+  color: #fff !important;
+  margin: 0 !important;
+  white-space: nowrap;
+}
+
+.header__menu {
+  flex-grow: 1;
+  background: transparent !important;
+  border-bottom: none !important;
+}
+
+.header__menu .ant-menu-item {
+  padding: 0 !important;
+  margin-right: 8px !important;
+}
+
+.header__link {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 20px;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.header__link:hover {
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+}
+
+.header__link.active {
+  background: rgba(255, 255, 255, 0.22);
+  color: #fff;
+  font-weight: 600;
+}
+
+.header__actions {
+  margin-left: auto;
+}
+
+.header__auth-btn {
+  background: #fff !important;
+  color: #ff5ca8 !important;
+  border: none !important;
+  border-radius: 999px !important;
+  font-weight: 700 !important;
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.22);
+}
+
+.header__auth-btn:hover,
+.header__auth-btn:focus {
+  background: #fff3f8 !important;
+  color: #ff5ca8 !important;
+}
+
+.auth-modal .ant-modal-content {
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+.auth-modal__title-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.auth-modal__title {
+  margin: 0 !important;
+  color: #2f2336 !important;
+}
+
+.auth-modal__subtitle {
+  color: #7a4a61;
+}
+
+.auth-tabs .ant-tabs-nav {
+  margin-bottom: 18px;
+}
+
+.auth-tabs .ant-tabs-tab {
+  font-weight: 600;
+}
+
+.auth-tabs .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: #ff5ca8 !important;
+}
+
+.auth-form {
+  width: 100%;
+}
+
+.auth-input .ant-input,
+.auth-input .ant-input-password {
+  border-radius: 14px;
+  border-color: #f2c7dc;
+  padding: 12px 14px;
+}
+
+.auth-input .ant-input:focus,
+.auth-input .ant-input-password:focus {
+  border-color: #ff5ca8;
+  box-shadow: 0 0 0 3px rgba(255, 92, 168, 0.12);
+}
+
+.auth-submit-btn {
+  height: 44px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ff5ca8, #ff7eb6) !important;
+  border: none !important;
+  font-weight: 700;
+}
